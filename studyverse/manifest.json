@@ -1,0 +1,10 @@
+{
+  "name": "Studyverse - Student Workspace",
+  "short_name": "Studyverse",
+  "description": "Learning and study planner for Iranian high school students",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "icons": []
+}
